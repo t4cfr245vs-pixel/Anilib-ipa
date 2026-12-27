@@ -3,7 +3,7 @@ name: Build AnimeLib IPA
 on:
   workflow_dispatch:
   push:
-  branches: [ main ]
+    branches: [ main ]
 
 jobs:
   build:
